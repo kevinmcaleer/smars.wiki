@@ -1,4 +1,4 @@
 # Welcome
-Welcome to the smars wiki!
+Welcome to the SMARS wiki!
 
-[[Test]]
+Visit <http://www.smarsfan.com> for more information about the SMARSFan project.
